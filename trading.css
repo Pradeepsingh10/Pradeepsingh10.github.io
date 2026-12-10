@@ -69,3 +69,26 @@ nav.open #burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
  nav.open ul{display:flex}nav.open{background:#04070d}
  nav ul a{padding:13px 14px;font-size:16px}
 }
+
+.badge.done{background:rgba(34,197,94,.15);border-color:rgba(34,197,94,.55);color:var(--g)}
+.badge.done i{background:var(--g);animation:pulse 1.6s infinite}
+.pts{margin:0 0 20px;padding:0;list-style:none;max-width:760px}
+.pts li{position:relative;padding-left:22px;margin-bottom:8px;color:var(--ink)}
+.pts li::before{content:"▹";position:absolute;left:0;color:var(--g)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.chip{padding:5px 13px;border-radius:999px;font-size:13px;background:rgba(34,197,94,.10);border:1px solid rgba(34,197,94,.3);transition:.25s}
+.chip:hover{background:var(--g);color:#04101a;transform:translateY(-2px)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.shot{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:rgba(0,0,0,.35);cursor:zoom-in;transition:.35s}
+.shot:hover{transform:translateY(-6px);border-color:rgba(34,197,94,.55);box-shadow:0 20px 44px rgba(34,197,94,.14)}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.shot figcaption{padding:10px 14px;font-size:13px;color:var(--muted)}
+.loadcard{border:1px dashed rgba(255,255,255,.22);border-radius:18px;padding:34px;background:var(--card);max-width:620px}
+.loadcard .lt{font-family:"Space Grotesk",sans-serif;font-size:26px;font-weight:700}
+.loadcard p{color:var(--muted);margin:6px 0 22px}
+.dots i{font-style:normal;animation:dotb 1.2s infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes dotb{0%,60%,100%{opacity:.2}30%{opacity:1}}
+.sk{height:12px;border-radius:8px;margin-bottom:12px;background:linear-gradient(90deg,rgba(255,255,255,.06) 25%,rgba(255,255,255,.16) 50%,rgba(255,255,255,.06) 75%);background-size:200% 100%;animation:sh 1.5s linear infinite}
+.sk.s2{width:60%}
+@keyframes sh{to{background-position:-200% 0}}
+.auto:has(.badge.done){border-color:rgba(34,197,94,.4);background:linear-gradient(135deg,rgba(34,197,94,.08),rgba(56,189,248,.04))}

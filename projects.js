@@ -6,17 +6,17 @@
 
 const PROFILE = {
   name: "Pradeep Singh",
-  headline: "Computer Science graduate focused on data engineering and analytics.",
-  roles: ["Data Engineering", "Python & SQL Pipelines", "Power BI Dashboards", "Data Analytics"],   // typing animation in the hero
+    headline: "Computer Science graduate focused on  data engineering and algorithmic trading.",
+   roles: ["Data Engineering", "Python & SQL Pipelines", "Power BI Dashboards", "Data Analytics", "Algo Trading", "EA Building"],   // typing animation in the hero
   about: "I build data pipelines and dashboards. During my internship at Jindal Steel & Power Ltd., I independently built a real-time pipeline that turns email alerts into structured SQL data and Power BI dashboards. I work with Python, SQL and Power BI, and I like taking a problem from raw data to a decision-ready report.",
   aboutMe: {
     photo: "images/pradeep.jpg",
-    intro: "I'm Pradeep Singh, a Computer Science graduate from India. I work with Python, SQL and Power BI, building data pipelines and dashboards. I also work on automation, including automating trading strategies with Python and APIs.",
+    intro: "I'm Pradeep Singh, a Computer Science graduate from India. I work with Python, SQL and Power BI, building data pipelines and dashboards. I also work on automation, including an MT5 Expert Advisor for my own trading strategy.",
     strengths: "Always positive thinking towards my work, discipline and quick learner.",
     weakness: "I tend to get deeply immersed in my work, to the point where I lose track of time and meals."
   },
   email: "pradeepsingh0369@gmail.com",
-  location: "Raigarh, Chhattisgarh, India",
+  location: "Chhattisgarh, India",
   // Leave a link empty ("") to hide it. Add yours when ready.
   github: "https://github.com/Pradeepsingh10",
   linkedin: "https://www.linkedin.com/in/pradeep-singh-bb02733b5/",
